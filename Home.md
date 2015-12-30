@@ -1,3 +1,3 @@
 ### 목차
-- [Commands]
-- [Permissions]
+- [[Commands]]
+- [[Permissions]]
