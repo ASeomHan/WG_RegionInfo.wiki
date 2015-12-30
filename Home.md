@@ -1,1 +1,3 @@
-Welcome to the WG_RegionInfo wiki!
+### 목차
+- [Commands]
+- [Permissions]
